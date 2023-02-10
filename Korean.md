@@ -51,4 +51,3 @@
     "URL": "watch?v=AfvK3NWSxUI"
   }
 ]
-```
