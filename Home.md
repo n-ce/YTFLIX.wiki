@@ -1,8 +1,28 @@
-Welcome to the YTFLIX wiki where you get to add to or edit the database!
-
-## Index
-- [Originals](https://github.com/n-ce/YTFLIX/wiki/Originals)
-- [Anime](https://github.com/n-ce/YTFLIX/wiki/Anime)
-- [English](https://github.com/n-ce/YTFLIX/wiki/English)
-- [Hindi](https://github.com/n-ce/YTFLIX/wiki/Hindi)
-- [Korean](https://github.com/n-ce/YTFLIX/wiki/Korean)
+```
+[
+  {
+    "name": "Originals",
+    "description": "Watch Officialy Released Movies & Documentaries.",
+    "thumbnail": "Assets/Backgrounds/Originals.webp"
+  },
+  {
+    "name": "Anime",
+    "description": "Watch Anime and Movies in Japanese & English.",
+    "thumbnail": "Assets/Backgrounds/Anime.webp"
+  },
+  {
+    "name": "English",
+    "description": "Watch Hollywood & Global Content in English & Hindi Dubbed.",
+    "thumbnail": "Assets/Backgrounds/English.webp"
+  },
+  {
+    "name": "Hindi",
+    "description": "Watch Movies from Bollywood & Hindi Indie Content.",
+    "thumbnail": "Assets/Backgrounds/Hindi.webp"
+  },
+  {
+    "name": "Korean",
+    "description": "Watch South Korean Movies on Youtube.",
+    "thumbnail": "Assets/Backgrounds/Korean.webp"
+  }
+]
